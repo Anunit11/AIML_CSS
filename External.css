@@ -1,12 +1,145 @@
-/* h1 {
+/* h2 {
     color: purple;
-    background-color: lightgray;
 } */
 
-div {
-    box-sizing: content-box;
+/* div {
+    width: 100%;
+    text-align: center;
     padding: 10px;
-    border: 1px solid red;
-    height: 400px;
-    width: 5%;
+    height: 200px;
+    margin: 10px;
+    border: 5px solid black;
+} */
+
+/* .outer {
+    box-sizing: border-box;
+    width: 300px;
+    padding: 10px;
+    height: 200px;
+    margin: 5px;
+    border: 2px solid black;
+} */
+
+/* .box {
+    border: 2px solid black;
+    padding: 15px;
+    width: 350px;
 }
+
+.box h2 {
+    color: purple;
+    text-align: center;
+}
+
+
+.box p {
+    color: red;
+} */
+
+/* div{
+    height: 150px;
+    width: 700px;
+    padding: 10px;
+    margin: auto;
+    border: 1px solid black;
+}
+
+h3{
+    color: purple;
+    text-align: center;
+}
+
+p{
+    color: red;
+} */
+
+/* .outer {
+    height: 300px;
+    width: 700px;
+    padding: 10px;
+    margin: auto;
+    border: 1px solid black;
+}
+
+.inner1{
+    display: inline-block;
+    height: 300px;
+    width: 100px;
+    padding: 10px;
+    margin: auto;
+    border: 20px solid blue;
+    background-color: lightyellow;
+    line-height: 80px;
+    text-align: center;
+}
+
+.inner2{
+    display: inline-block;
+    height: 300px;
+    width:  100px;
+    padding: 10px;
+    margin: auto;
+    border: 20px solid blue;
+    background-color: red;
+    line-height: 80px;
+    text-align: center;
+}
+
+.inner3{
+    display: inline-block;
+    height: 300px;
+    width: 100px;
+    padding: 10px;
+    margin: auto;
+    border: 20px solid blue;
+    background-color: skyblue;
+    line-height: 80px;
+    text-align: center;
+} */
+
+/* .container {
+    height: 400px;
+    width: 800px;
+    padding: 10px;
+    margin: auto;
+    border: 1px solid black;
+}
+
+.inner {
+    display: inline-block;
+    height: 250px;
+    width: 150px;
+    padding: 5px;
+    margin: 10px;
+    border: 1px solid black;
+    text-align: center;
+    vertical-align: top;
+}
+
+.box1 {
+    background-color: rgb(182, 182, 47);
+}
+
+.box2 {
+    background-color: rgb(216, 45, 96);
+}
+
+.box3 {
+    background-color: lightblue;
+} */
+
+.float-box {
+    background-color: pink;
+    border: 1px solid black;
+    padding: 15px;
+    width: 600px;
+    overflow: auto;
+}
+
+.float-box img {
+    float: left;
+    width: 150px;
+    height: 200px;
+    margin: 10px;
+}
+
