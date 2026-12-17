@@ -4,6 +4,7 @@
     height: 300px;
     width: 800px;
     border: 1px solid black;
+    /* flex-wrap: wrap; */
 }
 
 
